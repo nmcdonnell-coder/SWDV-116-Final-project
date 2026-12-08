@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <meta name="description" content="This is the website for Nicole's Coffee Shop, a quaint cafe based in Southern Idaho.">
+   <title>Nicole's Coffee Shop</title>
+   <link rel="stylesheet" href="styles.css">
+   <script src="main.js" defer></script>
+</head>
+<body>
+   <header>
+   <nav class="navbar">
+   <a href="index.html" class="logo">
+      Nicole's Coffee Shop
+   </a>
+   <button class="menu-toggle" id="menu-toggle"
+      aria-label="Open navigation menu"
+      aria-expanded="false"
+      aria-controls="nav-links">
+         ☰
+   </button>
+   <ul class="nav-links" id="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="contact.html">Contact</a></li>
+   </ul>
+   </nav>
+   </header>
+   <main>
+      <section class="hero">
+         <video autoplay muted loop controls>
+            <source src="coffee-shop-video.mp4.mp4" type="video/mp4">
+            <track src="captions.vtt"
+               kind="captions"
+               srclang="en"
+               label="English"
+               default>
+            Sorry, your browser does not support HTML video.
+         </video>
+      </section>
+      <section class="hours">
+        <h2>Our Hours</h2>
+        <ul>
+            <li>Monday - Friday: 9:00 AM - 5:00 PM</li>
+            <li>Saturday: 10:00 AM - 4:00 PM</li>
+            <li>Sunday: 11:00 AM - 3:00 PM</li>
+        </ul>
+   </section>
+   <section class="about">
+      <h2>About Us</h2>
+      <p>
+         Hi! My name is Nicole McDonnell, and I'm the owner of Nicole's Coffee Shop. 
+         We are a small, locally owned business based in Southern Idaho. Whether you're looking
+         for a warm cup of coffee, a tasty pastry, or some good vibes, we've got it. So why don't
+         you come on by, and we'll be happy to show you the finest hospitality Idaho has to offer. 
+      </p>
+   </section>
+   </main>
+   <footer>
+   </footer>
+</body>
+</html>

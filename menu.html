@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore the menu at Nicole's Coffee Shop.">
+    <title>Nicole's Coffee Shop | Menu</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="main.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                Nicole's Coffee Shop
+            </a>
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="nav-links">
+                ☰
+            </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html" class="active">Menu</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="menu-section">
+        <h1>Menu</h1>
+        <p>Tasty treats made fresh daily~!</p>
+        <div class="menu-filters">
+            <button class="filter-btn active" data-filter="all">
+                All Items
+            </button>
+            <button class="filter-btn" data-filter="hot">
+                Hot Drinks
+            </button>
+            <button class="filter-btn" data-filter="cold">
+                Cold Drinks
+            </button>
+            <button class="filter-btn" data-filter="pastries">
+                Pastries
+            </button>
+            <button class="filter-btn" data-filter="sandwiches">
+                Sandwiches
+            </button>
+        </div>
+        <div class="menu-grid" id="menu-grid">
+        <article class="menu-item" data-category="hot">
+            <img src="latte.jpg" alt="Vanilla latte">
+            <h3>Vanilla Latte</h3>
+            <p>Espresso blended with steamed milk and topped with vanilla cream and cinnamon powder.</p>
+            <p class="price">$3.50</p>
+            <button class="order-btn">Order</button>
+        </article>
+        <article class="menu-item" data-category="hot">
+            <img src="cappuccino.jpg" alt="Cappuccino">
+            <h3>Cappuccino</h3>
+            <p>Rich and smooth espresso topped with cream in a unique design.</p>
+            <p class="price">$3.00</p>
+            <button class="order-btn">Order</button>
+        </article>
+        <article class="menu-item" data-category="hot">
+            <img src="coffee.jpg" alt="Coffee">
+            <h3>Black coffee</h3>
+            <p>A simple coffee, black.</p>
+            <p class="price">$1.25</p>
+            <button class="order-btn">Order</button>
+        </article>
+        <article class="menu-item" data-category="hot">
+            <img src="hot_cocoa.jpg" alt="Hot cocoa">
+            <h3>Hot Chocolate</h3>
+            <p>A holiday classic: warmed milk combined with chocolate syrup, topped with fluffy marshmallows</p>
+            <p class="price">$2.75</p>
+            <button class="order-btn">Order</button>
+        </article>
+        <article class="menu-item" data-category="cold">
+            <img src="iced_coffee.jpg" alt="Iced coffee">
+            <h3>Iced Coffee</h3>
+            <p>A refreshing iced coffee poured over crisp ice.</p>
+            <p class="price">$3.75</p>
+            <button class="order-btn">Order</button>
+        </article>
+        <article class="menu-item" data-category="cold">
+            <img src="iced_latte.jpg" alt="Iced latte">
+            <h3>Iced Latte</h3>
+            <p>Rich espresso poured over creamy milk and smooth-cut ice.</p>
+            <p class="price">$3.25</p>
+            <button class="order-btn">Order</button>
+        </article>
+        <article class="menu-item" data-category="cold">
+            <img src="lemonade.jpg" alt="Lemonade">
+            <h3>Lemonade</h3>
+            <p>Freshly squeezed lemon juice mixed with pure water and delicate sugar.</p>
+            <p class="price">$2.25</p>
+            <button class="order-btn">Order</button>
+        </article>
+        <article class="menu-item" data-category="cold">
+            <img src="smoothie.jpg" alt="Strawberry smoothie">
+            <h3>Strawberry Smoothie</h3>
+            <p>Local strawberries blended with creamy yogurt and milk, topped with additional strawberries.</p>
+            <p class="price">$3.00</p>
+            <button class="order-btn">Order</button>
+        </article>
+        <article class="menu-item" data-category="pastries">
+            <img src="croissant.jpg" alt="Croissant">
+            <h3>Croissant</h3>
+            <p>A croissant baked to perfection, flaky and buttery.</p>
+            <p class="price">$1.75</p>
+            <button class="order-btn" type="button">Order</button>
+        </article>
+        <article class="menu-item" data-category="pastries">
+            <img src="muffin.jpg" alt="Blueberry muffin">
+            <h3>Blueberry Muffin</h3>
+            <p>A moist, golden brown muffin baked with locally harvested blueberries.</p>
+            <p class="price">$0.75</p>
+            <button class="order-btn" type="button">Order</button>
+        </article>
+        <article class="menu-item" data-category="pastries">
+            <img src="cupcakes.jpg" alt="Cupcakes">
+            <h3>Cupcakes</h3>
+            <p>An assortment of cupcakes, adorned in smooth frosting and delicate sprinkles.</p>
+            <p class="price">$1.75</p>
+            <button class="order-btn" type="button">Order</button>
+        </article>
+        <article class="menu-item" data-category="pastries">
+            <img src="cookies.jpg" alt="Cookies">
+            <h3>Chocolate Chip Cookies</h3>
+            <p>A plate of chocolate chip cookies baked fresh daily.</p>
+            <p class="price">$4.00</p>
+            <button class="order-btn" type="button">Order</button>
+        </article>
+        <article class="menu-item" data-category="sandwiches">
+            <img src="grilled_cheese.jpg" alt="Grilled cheese sandwich">
+            <h3>Grilled Cheese</h3>
+            <p>A sandwich consisting of the finest cheddar cheese melted between two slices of sourdough bread.</p>
+            <p class="price">$3.50</p>
+            <button class="order-btn" type="button">Order</button>
+        </article>
+        <article class="menu-item" data-category="sandwiches">
+            <img src="turkey_club.jpg" alt="Turkey club">
+            <h3>Turkey Club</h3>
+            <p>Honey-roasted turkey, lettuce, tomato, and condiments of your choosing between two slices of grilled bread.</p>
+            <p class="price">$7.00</p>
+            <button class="order-btn" type="button">Order</button>
+        </article>
+        <article class="menu-item" data-category="sandwiches">
+            <img src="breakfast.jpg" alt="Breakfast sammy">
+            <h3>Breakfast Sandwich</h3>
+            <p>A fried egg, sausage patty, and grilled turkey bacon inside an English muffin.</p>
+            <p class="price">$4.50</p>
+            <button class="order-btn" type="button">Order</button>
+        </article>
+        <article class="menu-item" data-category="sandwiches">
+            <img src="blt.jpg" alt="BLT">
+            <h3>BLT</h3>
+            <p>A toasted sandwich with turkey bacon, avocado, tomato, lettuce, and a light spread of mayonnaise.</p>
+            <p class="price">$5.00</p>
+            <button class="order-btn" type="button">Order</button>
+        </article>
+        </div>
+        <dialog id="order-dialog">
+            <h2 id="order-dialog-title">Confirm Your Order</h2>
+            <div id="order-details">
+                <h3 id="order-item-name"></h3>
+                <p id="order-item-description"></p>
+                <p id="order-item-price"></p>
+            </div>
+            <button id="confirm-order" type="button">
+                Confirm
+            </button>
+            <button id="cancel-order" type="button">
+                Cancel
+            </button>
+        </dialog>
+        </section>
+    </main>
+    <footer>
+    </footer>
+</body>
+</html>
